@@ -5,11 +5,11 @@
 
 ### 目次
 
-* [チャンネルを変更したい](https://github.com/fuyuno/Norma/wiki/How-to-use/_edit#%E3%83%81%E3%83%A3%E3%83%B3%E3%83%8D%E3%83%AB%E3%82%92%E5%A4%89%E6%9B%B4%E3%81%97%E3%81%9F%E3%81%84)
-* [コメントを投稿したい](https://github.com/fuyuno/Norma/wiki/How-to-use/_edit#%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%82%92%E6%8A%95%E7%A8%BF%E3%81%97%E3%81%9F%E3%81%84)
-* [コメントをミュートしたい](https://github.com/fuyuno/Norma/wiki/How-to-use/_edit#%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%82%92%E3%83%9F%E3%83%A5%E3%83%BC%E3%83%88%E3%81%97%E3%81%9F%E3%81%84)
-* [最前面で表示したい/最前面で表示を解除したい](https://github.com/fuyuno/Norma/wiki/How-to-use/_edit#%E6%9C%80%E5%89%8D%E9%9D%A2%E3%81%A7%E8%A1%A8%E7%A4%BA%E3%81%97%E3%81%9F%E3%81%84%E6%9C%80%E5%89%8D%E9%9D%A2%E3%81%A7%E8%A1%A8%E7%A4%BA%E3%82%92%E8%A7%A3%E9%99%A4%E3%81%97%E3%81%9F%E3%81%84)
-* [設定画面を開きたい](https://github.com/fuyuno/Norma/wiki/How-to-use/_edit#%E8%A8%AD%E5%AE%9A%E7%94%BB%E9%9D%A2%E3%82%92%E9%96%8B%E3%81%8D%E3%81%9F%E3%81%84)
+* [チャンネルを変更したい](https://github.com/fuyuno/Norma/wiki/How-to-use#%83%60%83%83%83%93%83l%83%8B%82%F0%95%CF%8DX%82%B5%82%BD%82%A2)
+* [コメントを投稿したい](https://github.com/fuyuno/Norma/wiki/How-to-use#%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%82%92%E6%8A%95%E7%A8%BF%E3%81%97%E3%81%9F%E3%81%84)
+* [コメントをミュートしたい](https://github.com/fuyuno/Norma/wiki/How-to-use#%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%82%92%E3%83%9F%E3%83%A5%E3%83%BC%E3%83%88%E3%81%97%E3%81%9F%E3%81%84)
+* [最前面で表示したい/最前面で表示を解除したい](https://github.com/fuyuno/Norma/wiki/How-to-use#%E6%9C%80%E5%89%8D%E9%9D%A2%E3%81%A7%E8%A1%A8%E7%A4%BA%E3%81%97%E3%81%9F%E3%81%84%E6%9C%80%E5%89%8D%E9%9D%A2%E3%81%A7%E8%A1%A8%E7%A4%BA%E3%82%92%E8%A7%A3%E9%99%A4%E3%81%97%E3%81%9F%E3%81%84)
+* [設定画面を開きたい](https://github.com/fuyuno/Norma/wiki/How-to-use#%E8%A8%AD%E5%AE%9A%E7%94%BB%E9%9D%A2%E3%82%92%E9%96%8B%E3%81%8D%E3%81%9F%E3%81%84)
 
 <br>
 #### チャンネルを変更したい
