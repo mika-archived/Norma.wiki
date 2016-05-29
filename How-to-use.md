@@ -16,7 +16,8 @@
 視聴するチャンネルを変更するには、画像赤で囲んだ部分をクリックすることで変更できます。
 <img width="490" alt="default" src="https://cloud.githubusercontent.com/assets/10832834/15635059/7eae3b84-260f-11e6-933d-5e6b1b086059.PNG">  
 
-なお、マウスカーソルを上に持っていくことで、現在流れている番組と、放送時間を確認することができます。
+なお、マウスカーソルを上に持っていくことで、  
+現在放送中の番組と、放送時間を確認することができます。
 <img width="490" alt="default" src="https://cloud.githubusercontent.com/assets/10832834/15635072/dd1a3c86-260f-11e6-8dd1-7e567edbf495.PNG">
 
 <br>
