@@ -2,7 +2,7 @@ Norma がクラッシュした、もしくは起動しない方は、 Twitter �
 送信していただけると、修正の手がかりとなります。
 
 ## Norma 1.3.x (#90) 以降を使用している場合
-* `%APPDATA%\kokoiroworks.com\crashreports` にログファイルが生成されているので、 <br />
+* `%APPDATA%\kokoiroworks.com\Norma\crashreports` にログファイルが生成されているので、 <br />
   日付時間が一番新しい物を、 Issues を切るか、 Twitter などで報告してください。
 
 
