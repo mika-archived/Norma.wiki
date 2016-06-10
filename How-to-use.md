@@ -55,7 +55,7 @@ https://gist.github.com/fuyuno/28823063a95aba717e21d0661d98072e
 
 <br>
 #### 番組表を見たい
-ウィンドウ右上のカレンダーっぽいアイコンをクリックしてください。
+ウィンドウ右上のカレンダーっぽいアイコンをクリックしてください。  
 <img width="82" alt="default" src="https://cloud.githubusercontent.com/assets/10832834/15958469/cd2abc18-2f30-11e6-8626-c016a6858c14.PNG">  
 1~5秒程度で、番組表(`Norma.Iota.exe`)が起動します。  
 なお、番組表は起動した日を含めて、6日分を閲覧することができます。
