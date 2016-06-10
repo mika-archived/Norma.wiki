@@ -13,6 +13,7 @@
 * [設定画面を開きたい](https://github.com/fuyuno/Norma/wiki/How-to-use#%E8%A8%AD%E5%AE%9A%E7%94%BB%E9%9D%A2%E3%82%92%E9%96%8B%E3%81%8D%E3%81%9F%E3%81%84)
 * [番組表が見たい](https://github.com/fuyuno/Norma/wiki/How-to-use#%E7%95%AA%E7%B5%84%E8%A1%A8%E3%82%92%E8%A6%8B%E3%81%9F%E3%81%84)
 * [番組を視聴予約したい](https://github.com/fuyuno/Norma/wiki/How-to-use#%E7%95%AA%E7%B5%84%E3%82%92%E8%A6%96%E8%81%B4%E4%BA%88%E7%B4%84%E3%81%97%E3%81%9F%E3%81%84)
+
 <br>
 #### チャンネルを変更したい
 視聴するチャンネルを変更するには、画像赤で囲んだ部分をクリックすることで変更できます。
