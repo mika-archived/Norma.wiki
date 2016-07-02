@@ -16,6 +16,7 @@
     * [番組単体で予約](https://github.com/fuyuno/Norma/wiki/How-to-use#%E7%95%AA%E7%B5%84%E5%8D%98%E4%BD%93%E3%82%92%E4%BA%88%E7%B4%84)
     * [キーワードで予約](https://github.com/fuyuno/Norma/wiki/How-to-use#%E3%82%AD%E3%83%BC%E3%83%AF%E3%83%BC%E3%83%89%E3%81%A7%E4%BA%88%E7%B4%84)
     * [時間で予約](https://github.com/fuyuno/Norma/wiki/How-to-use#%E6%99%82%E9%96%93%E3%81%A7%E4%BA%88%E7%B4%84)
+    * [CMから予約](https://github.com/fuyuno/Norma/wiki/How-to-use#CM%e3%81%8b%e3%82%89%e4%ba%88%e7%b4%84)
 * [予約通知を常に有効にしたい](https://github.com/fuyuno/Norma/wiki/How-to-use#%E4%BA%88%E7%B4%84%E9%80%9A%E7%9F%A5%E3%82%92%E5%B8%B8%E3%81%AB%E6%9C%89%E5%8A%B9%E3%81%AB%E3%81%97%E3%81%9F%E3%81%84)
 
 <br>
@@ -99,6 +100,17 @@ Norma では、3タイプの予約方法があります。
 2. 「時間による予約」を選択します。
 3. 開始欄に「2016/06/10 18:00」と入力し、「繰り返し間隔」を「土曜日」にします。
 4. 「OK」をクリックします。
+
+
+<br>
+##### CMから予約
+ #127 以上のバージョンでは、 AbemaTV の番組 CM 横にでてくる予約ボタンでも、  
+予約することができます。
+
+1. CM を視聴します。
+2. 左下に出てくる、画像のボタンをクリックします。 <br />
+   ![cmtt-4lvyaaqxam](https://cloud.githubusercontent.com/assets/10832834/16540166/6a4e8bf8-4095-11e6-89d4-1c0458e6a663.jpg)
+
 
 <br>
 #### 予約通知を常に有効にしたい
