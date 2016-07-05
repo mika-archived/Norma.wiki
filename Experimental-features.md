@@ -2,7 +2,7 @@
 今後のリリースによって、削除される場合があります。
 
 ## 目次
-* 画質変更
+* [画質変更](https://github.com/fuyuno/Norma/wiki/Experimental-features#%E7%94%BB%E8%B3%AA%E5%A4%89%E6%9B%B4)
 
 <br />
 
