@@ -14,7 +14,7 @@ Norma を動作させるには、以下の物をインストールしておく�
 
 なお、作者は以下の環境で開発・動作(し|させ)ています。
 
-* Windows 10 Pro x64
+* Windows 10 Pro x64 TH2 (1511)
 * Microsoft Visual Studio 2015 Community
 
 なお、 Windows 7 及び x86 アーキテクチャでは動作確認を行っていません。  
